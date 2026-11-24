@@ -1,11 +1,11 @@
 cask "knock-app" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.0.27"
-  sha256 arm:   "35c0a8faf92dadc6cc18328d5fa2c176b5b01632cfd712b3301c7529224a1c07",
-         intel: "490a157780072d1d90e632cd457333f9f48260d64bca3c4ae39aa5b86a21ccba"
+  version "0.0.28"
+  sha256 arm:   "3ae52497ad03871c6f099c0a1f164ef5ed9d58196ae1217a4a2e802855111d67",
+         intel: "90793cd8a602e682340ca87ffdf4942587483ebbf67cc138ae158b7aa9d62110"
 
-  url "https://github.com/jairoFernandez/knock/releases/download/v0.0.27/Knock_#{version}_#{arch}.dmg"
+  url "https://github.com/jairoFernandez/knock/releases/download/v0.0.28/Knock_#{version}_#{arch}.dmg"
   name "Knock"
   desc "Git-native HTTP client and workspace toolkit"
   homepage "https://github.com/jairoFernandez/knock"
