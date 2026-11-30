@@ -5,23 +5,23 @@ class Knock < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jairoFernandez/knock/releases/download/v0.0.29/knock-0.0.29-macos-aarch64.tar.gz"
-      sha256 "b75d63e206b9098b53ed3b700611231824f9569c2ce3f3af9947a0b2c668ae50"
+      url "https://github.com/jairoFernandez/knock/releases/download/v0.0.30/knock-0.0.30-macos-aarch64.tar.gz"
+      sha256 "f57c07360ada30b7f00fbc1506e7e8b4a6d5911798350a2548e0b14614edad30"
     end
     on_intel do
-      url "https://github.com/jairoFernandez/knock/releases/download/v0.0.29/knock-0.0.29-macos-x86_64.tar.gz"
-      sha256 "cd3ead728212a943aaa98f4ca3fe1cfc433e98b91674dd86d5400ec8ebc7258d"
+      url "https://github.com/jairoFernandez/knock/releases/download/v0.0.30/knock-0.0.30-macos-x86_64.tar.gz"
+      sha256 "879accb8fa231747af5e38b9e82f9d98e3333fb05950efe74f4098fb2ca29e0b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jairoFernandez/knock/releases/download/v0.0.29/knock-0.0.29-linux-aarch64.tar.gz"
-      sha256 "9ea0d25f4efb293de424bba29beb8bd2b0b38f7146e11a07df91fc700b63b69d"
+      url "https://github.com/jairoFernandez/knock/releases/download/v0.0.30/knock-0.0.30-linux-aarch64.tar.gz"
+      sha256 "2bd14ec87dc1e2bd7b45495a2a1dfb9d9ec20980632c5627d6b371909e204242"
     end
     on_intel do
-      url "https://github.com/jairoFernandez/knock/releases/download/v0.0.29/knock-0.0.29-linux-x86_64.tar.gz"
-      sha256 "f5c9dc7d145c7d91346f04f7274183140ef89a0b3b6f24dfdb6cae2129c095c1"
+      url "https://github.com/jairoFernandez/knock/releases/download/v0.0.30/knock-0.0.30-linux-x86_64.tar.gz"
+      sha256 "17f954c462ca875f251ab86c7b04c2b651f4e0ae924a70acb9d205503c3e76e3"
     end
   end
 
