@@ -6,22 +6,22 @@ class Knock < Formula
   on_macos do
     on_arm do
       url "https://github.com/jairoFernandez/knock/releases/download/v0.0.38/knock-0.0.38-macos-aarch64.tar.gz"
-      sha256 "041ed82f0d9b035ce359a9c597161e56b170b38c797b4f1febbe2eaae123c28f"
+      sha256 "4d1ef9f5c36614b7cd5ef65d4f4b4499cf15a8a3eb174091df4314f98e5b573c"
     end
     on_intel do
       url "https://github.com/jairoFernandez/knock/releases/download/v0.0.38/knock-0.0.38-macos-x86_64.tar.gz"
-      sha256 "512e1a7c41bf7fec814bb56c3513b43396780b749e432d11f1d7fb3db9fa1dca"
+      sha256 "dfd64a7ce55c3d8bb9969d7581ed46b45c65a5c422a86db8bb7ba3be05d3c18e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/jairoFernandez/knock/releases/download/v0.0.38/knock-0.0.38-linux-aarch64.tar.gz"
-      sha256 "f2214f7b2c8ecd5a60a329353b1d203cd001c5a3888bb73dba6910ea2ce66205"
+      sha256 "546f19be88c089b833ce081afab153719dbb6cd7a0a345843cd9a3881d30fe64"
     end
     on_intel do
       url "https://github.com/jairoFernandez/knock/releases/download/v0.0.38/knock-0.0.38-linux-x86_64.tar.gz"
-      sha256 "9b4a479d10a014a917cf1d5934e9f4a37a72b33dfc3b9e0719633ef4ff71269f"
+      sha256 "bdc7c0ab2a88b005eeea0c1e7c64eea734dd94a751febd09b3accc4198f69093"
     end
   end
 

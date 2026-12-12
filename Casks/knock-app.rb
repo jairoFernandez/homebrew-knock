@@ -2,8 +2,8 @@ cask "knock-app" do
   arch arm: "aarch64", intel: "x64"
 
   version "0.0.38"
-  sha256 arm:   "1e5753a3df4eb16468c284a3b3d98bab6472ec2e158383a12a69e8a5df2162d8",
-         intel: "87e56fee6b8ee7d255f4c92cbceb0391ada52d42c5832a2058b9332e6e0f4b62"
+  sha256 arm:   "39fcea7a180c61a0d04f344bc48c434959b35d19e1a8b3a1523615ea15f1f20a",
+         intel: "bf7447a14af7d608db6f6f2807d20a7223cce14f921454500186b778ad5dc309"
 
   url "https://github.com/jairoFernandez/knock/releases/download/v0.0.38/Knock_#{version}_#{arch}.dmg"
   name "Knock"
